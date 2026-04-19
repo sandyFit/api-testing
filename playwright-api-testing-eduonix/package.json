@@ -1,0 +1,31 @@
+{
+  "name": "playwright-api-testing",
+  "version": "1.0.0",
+  "description": "---\r # Playwright API Testing Setup Guide\r ---",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "test": "npx playwright test"
+  },
+  "keywords": [
+    "playwright",
+    "javascript",
+    "fakerjs",
+    "playwright api testing",
+    "playwright api testing example",
+    "playwright api testing nodejs course",
+    "Haider Malik"
+  ],
+  "author": "Haider Malik",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^8.0.2",
+    "@playwright/test": "^1.47.2",
+    "@types/node": "^22.7.4",
+    "nodemon": "^3.1.7"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
